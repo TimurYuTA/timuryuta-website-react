@@ -17,11 +17,11 @@ function App() {
         <ScrollToTop />
         <Navbar />
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="projects" element={<Projects />} />
-          <Route path="project/:id" element={<ProjectDetails />} />
-          <Route path="skills" element={<Skills />} />
-          <Route path="contact" element={<Contact />} />
+          <Route exact path="/" element={<Home />} />
+          <Route exact path="projects" element={<Projects />} />
+          <Route exact path="project/:id" element={<ProjectDetails />} />
+          <Route exact path="skills" element={<Skills />} />
+          <Route exact path="contact" element={<Contact />} />
           <Route path="*" element={<NoPage />} />
         </Routes>
         <Footer />
