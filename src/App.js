@@ -22,7 +22,7 @@ function App() {
           <Route exact path="project/:id" element={<ProjectDetails />} />
           <Route exact path="skills" element={<Skills />} />
           <Route exact path="contact" element={<Contact />} />
-          <Route path="*" element={<NoPage />} />
+          <Route exact path="*" element={<NoPage />} />
         </Routes>
         <Footer />
       </Router>
