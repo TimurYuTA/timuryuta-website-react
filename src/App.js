@@ -13,7 +13,7 @@ import "./styles/main.css";
 function App() {
   return (
     <div className="App">
-      <Router>
+      <Router basename={process.env.PUBLIC_URL}>
         <ScrollToTop />
         <Navbar />
         <Routes>
