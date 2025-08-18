@@ -7,6 +7,7 @@ import Projects from "./pages/Projects";
 import ProjectDetails from "./pages/ProjectDetails";
 import Skills from "./pages/Skills";
 import Contact from "./pages/Contact";
+import NoPage from "./pages/NoPage";
 import "./styles/main.css";
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
           <Route path="project/:id" element={<ProjectDetails />} />
           <Route path="skills" element={<Skills />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="*" element={<NoPage />} />
         </Routes>
         <Footer />
       </Router>
