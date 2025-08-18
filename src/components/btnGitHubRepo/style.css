@@ -1,0 +1,26 @@
+/* btn with outline */
+
+.btn-outline {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+
+  height: 48px;
+  padding: 12px 20px;
+
+  border: 1px solid var(--btn-outline-border);
+  border-radius: 5px;
+  background-color: var(--btn-outline-bg);
+  color: var(--btn-outline-text);
+
+  transition: background-color 0.2s ease-in;
+}
+
+.btn-outline:hover {
+  background-color: var(--btn-outline-hover);
+}
+
+.btn-outline:active {
+  position: relative;
+  transform: translateY(1px);
+}
