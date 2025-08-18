@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/timuryuta-website-react/static/css/main.2b797c06.css",
-    "main.js": "/timuryuta-website-react/static/js/main.f31e61c5.js",
+    "main.js": "/timuryuta-website-react/static/js/main.0331aa40.js",
     "static/js/453.093fb57c.chunk.js": "/timuryuta-website-react/static/js/453.093fb57c.chunk.js",
     "static/media/logo.svg": "/timuryuta-website-react/static/media/logo.6dc0442bdac87ac574a3199db9b96f06.svg",
     "static/media/horsesIceland-bg@2x.jpg": "/timuryuta-website-react/static/media/horsesIceland-bg@2x.38821112b32306b95207.jpg",
@@ -28,11 +28,11 @@
     "static/media/sun.svg": "/timuryuta-website-react/static/media/sun.ad678b20f2d1746ef4a0e7076163e4b0.svg",
     "static/media/linkedin.svg": "/timuryuta-website-react/static/media/linkedin.50036dead5fe9649e3c243ed63c3d354.svg",
     "main.2b797c06.css.map": "/timuryuta-website-react/static/css/main.2b797c06.css.map",
-    "main.f31e61c5.js.map": "/timuryuta-website-react/static/js/main.f31e61c5.js.map",
+    "main.0331aa40.js.map": "/timuryuta-website-react/static/js/main.0331aa40.js.map",
     "453.093fb57c.chunk.js.map": "/timuryuta-website-react/static/js/453.093fb57c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.2b797c06.css",
-    "static/js/main.f31e61c5.js"
+    "static/js/main.0331aa40.js"
   ]
 }
